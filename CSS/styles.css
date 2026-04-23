@@ -1,0 +1,31 @@
+
+
+   .hero { 
+  background-color: #1A1030;
+  background-image: url('img/fondo\ imagen.jpg' );
+  background-size: cover;   background-position: center;
+  height: 1000px;
+  
+}
+ 
+.caja {
+  width: 300px;
+  height: 200px;
+  /* Padding (arriba | derecha | abajo | izquierda) */
+  padding: 20px;          /* los 4 lados iguales */
+  padding: 20px 20px;     /* vertical | horizontal */
+  padding-top: 15px;
+  border: 20px solid #0f40c9;
+  border-radius: 20px;
+  margin: 0 auto;         /* centrar horizontalmente */
+  margin-bottom: 18px;
+  box-sizing: border-box;
+}
+  body {
+background-color: aquamarine;
+
+  }
+
+
+
+
